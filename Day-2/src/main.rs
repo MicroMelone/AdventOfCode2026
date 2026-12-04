@@ -44,6 +44,7 @@ fn main() -> Result<(), Box<dyn Error>> {
         current_waypoint = next_waypoint;
     }
 
+    // println!("--- Day 2 | Part 1 ---");
     println!("--- Day 2 | Part 2 ---");
     println!("{}", total_distance);
     Ok(())
