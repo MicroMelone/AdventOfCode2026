@@ -9,7 +9,6 @@ fn main() -> Result<(), Box<dyn Error>> {
     let file = File::open(file_path)?;
     let reader = BufReader::new(file);
 
-    let mut total_sum = 0;
     let mut numbers_count = HashMap::new();
 
     for result in reader.lines() {
